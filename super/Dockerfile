@@ -1,0 +1,6 @@
+FROM node:latest
+WORKDIR /Dockerapp
+COPY . .
+RUN npm install
+EXPOSE 3000
+CMD [ "npm" , "start"]
